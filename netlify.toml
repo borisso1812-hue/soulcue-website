@@ -521,3 +521,136 @@
   status = 301
   force = true
 
+# Legacy relative links from the first ES release (text used as href)
+[[redirects]]
+  from = "/es/App%20diario%20de%20humor"
+  to = "/es/app-diario-de-humor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/App diario de humor"
+  to = "/es/app-diario-de-humor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/C%C3%B3mo%20manejar%20la%20ansiedad"
+  to = "/es/como-calmar-la-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Cómo manejar la ansiedad"
+  to = "/es/como-calmar-la-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Cómo procesar las emociones"
+  to = "/es/como-procesar-las-emociones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/C%C3%B3mo%20procesar%20las%20emociones"
+  to = "/es/como-procesar-las-emociones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Detonantes%20emocionales"
+  to = "/es/detonantes-emocionales"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Detonantes emocionales"
+  to = "/es/detonantes-emocionales"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Preguntas para diario sobre ansiedad"
+  to = "/es/preguntas-para-diario-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Preguntas%20para%20diario%20sobre%20ansiedad"
+  to = "/es/preguntas-para-diario-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Preguntas para diario"
+  to = "/es/preguntas-para-diario-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Preguntas%20para%20diario"
+  to = "/es/preguntas-para-diario-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Resiliencia%20emocional"
+  to = "/es/como-construir-resiliencia-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Resiliencia emocional"
+  to = "/es/como-construir-resiliencia-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Señales de agotamiento emocional"
+  to = "/es/senales-de-agotamiento-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Se%C3%B1ales%20de%20agotamiento%20emocional"
+  to = "/es/senales-de-agotamiento-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/T%C3%A9cnicas%20de%20grounding"
+  to = "/es/tecnicas-de-grounding-para-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Técnicas de grounding"
+  to = "/es/tecnicas-de-grounding-para-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/Técnicas de regulación emocional"
+  to = "/es/tecnicas-de-regulacion-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/T%C3%A9cnicas%20de%20regulaci%C3%B3n%20emocional"
+  to = "/es/tecnicas-de-regulacion-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/¿Por qué me siento ansioso sin razón"
+  to = "/es/por-que-me-siento-ansioso-sin-razon"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/%C2%BFPor%20qu%C3%A9%20me%20siento%20ansioso%20sin%20raz%C3%B3n"
+  to = "/es/por-que-me-siento-ansioso-sin-razon"
+  status = 301
+  force = true
+
