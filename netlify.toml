@@ -665,3 +665,27 @@
   to = "/es/test-de-autoestima"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/es/emociones-basicas.html"
+  to = "/es/emociones-basicas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/sentimientos-y-emociones.html"
+  to = "/es/sentimientos-y-emociones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/frases-de-autoestima.html"
+  to = "/es/frases-de-autoestima"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/autoestima-baja.html"
+  to = "/es/autoestima-baja"
+  status = 301
+  force = true
