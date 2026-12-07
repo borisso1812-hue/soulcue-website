@@ -654,3 +654,14 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/es/emociones-positivas-y-negativas.html"
+  to = "/es/emociones-positivas-y-negativas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/test-de-autoestima.html"
+  to = "/es/test-de-autoestima"
+  status = 301
+  force = true
