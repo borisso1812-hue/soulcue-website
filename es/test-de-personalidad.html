@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3N4WH1E76S"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3N4WH1E76S');</script>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test de Personalidad Gratis: Descubre tus 5 Grandes Rasgos (Big Five) | SoulCue</title>
+  <meta name="description" content="Test de personalidad gratis basado en el modelo Big Five: 20 preguntas para conocer tu extraversión, amabilidad, responsabilidad, estabilidad emocional y apertura. Resultado al instante.">
+  <link rel="canonical" href="https://soulcue.org/es/test-de-personalidad">
+  <link rel="alternate" hreflang="es" href="https://soulcue.org/es/test-de-personalidad">
+  <link rel="alternate" hreflang="x-default" href="https://soulcue.org/es/test-de-personalidad">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Test de personalidad: descubre tus 5 grandes rasgos">
+  <meta property="og:description" content="Test de personalidad gratis basado en el modelo Big Five: 20 preguntas para conocer tu extraversión, amabilidad, responsabilidad, estabilidad emocional y apertura. Resultado al instante.">
+  <meta property="og:url" content="https://soulcue.org/es/test-de-personalidad">
+  <meta property="og:image" content="https://soulcue.org/images/app-hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Quiz", "name": "Test de personalidad Big Five", "description": "Test de personalidad gratis basado en el modelo Big Five: 20 preguntas para conocer tu extraversión, amabilidad, responsabilidad, estabilidad emocional y apertura. Resultado al instante.", "url": "https://soulcue.org/es/test-de-personalidad", "inLanguage": "es", "isAccessibleForFree": true, "author": {"@type": "Organization", "name": "SoulCue", "url": "https://soulcue.org/"}, "about": {"@type": "Thing", "name": "Rasgos de personalidad"}, "educationalLevel": "beginner"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es el test de los 5 grandes rasgos de personalidad?", "acceptedAnswer": {"@type": "Answer", "text": "Es un test basado en el modelo Big Five, que describe la personalidad en cinco rasgos: extraversión, amabilidad, responsabilidad, estabilidad emocional y apertura a la experiencia. Es el modelo con más respaldo científico."}}, {"@type": "Question", "name": "¿Cuánto tarda el test?", "acceptedAnswer": {"@type": "Answer", "text": "Unos 4 minutos. Son 20 afirmaciones con cinco opciones de respuesta."}}, {"@type": "Question", "name": "¿Este test es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Es gratis, no necesitas registrarte y ves el resultado al instante."}}, {"@type": "Question", "name": "¿Es mejor que el test MBTI?", "acceptedAnswer": {"@type": "Answer", "text": "Miden cosas distintas. El MBTI te asigna uno de 16 tipos; el Big Five mide rasgos en una escala continua. La investigación en psicología usa sobre todo el Big Five porque sus resultados son más estables y predicen mejor la conducta."}}, {"@type": "Question", "name": "¿Mi personalidad puede cambiar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, de forma gradual. La investigación muestra que muchas personas se vuelven más responsables, amables y estables emocionalmente con los años, y que algunos rasgos cambian con intervenciones como la terapia."}}]}</script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --purple: #7B3FE4; --purple-light: #EDE9FF; --purple-dark: #5a2db0;
+      --bg: #F7F5FF; --text: #1A1A1A; --text-2: #555;
+      --green: #22C55E; --yellow: #F59E0B; --red: #EF4444;
+    }
+    body { font-family: 'DM Sans', sans-serif; color: var(--text); background: #fff; }
+
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 0 40px; height: 64px; display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(123,63,228,0.08); gap: 32px; }
+    .nav-logo { font-family: 'DM Serif Display', serif; font-size: 22px; color: var(--purple); text-decoration: none; display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .nav-links { display: flex; gap: 4px; align-items: center; flex: 1; }
+    .nav-links a { text-decoration: none; color: #444; font-size: 14px; font-weight: 500; padding: 8px 14px; border-radius: 8px; transition: background 0.15s, color 0.15s; }
+    .nav-links a:hover { background: #F5F5F5; color: #1A1A1A; }
+    .nav-links a.active { color: var(--purple); background: var(--purple-light); }
+    .nav-cta { background: var(--purple); color: white; padding: 10px 22px; border-radius: 50px; text-decoration: none; font-weight: 500; font-size: 14px; white-space: nowrap; flex-shrink: 0; }
+    .nav-burger { display: none; background: none; border: none; font-size: 22px; cursor: pointer; }
+    @media (max-width: 768px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .nav-links.open { display: flex; position: fixed; top: 64px; left: 0; right: 0; background: white; flex-direction: column; padding: 12px; gap: 4px; border-bottom: 1px solid #eee; z-index: 99; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+      .nav-burger { display: block; }
+    }
+
+    /* HERO */
+    .quiz-hero {
+      background: linear-gradient(160deg, #f0e8ff 0%, var(--bg) 60%, #fff 100%);
+      padding: 100px 40px 48px;
+      text-align: center;
+    }
+    .quiz-tag { display: inline-block; background: var(--purple-light); color: var(--purple); padding: 6px 16px; border-radius: 50px; font-size: 13px; font-weight: 500; margin-bottom: 20px; }
+    .quiz-hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(32px, 5vw, 52px); line-height: 1.15; max-width: 680px; margin: 0 auto 16px; }
+    .quiz-hero p { font-size: 17px; color: var(--text-2); max-width: 480px; margin: 0 auto 32px; line-height: 1.7; }
+    .quiz-meta { display: flex; gap: 24px; justify-content: center; font-size: 14px; color: #888; }
+    .quiz-meta span::before { margin-right: 6px; }
+
+    /* QUIZ CONTAINER */
+    .quiz-wrap { max-width: 680px; margin: 0 auto; padding: 48px 40px 80px; }
+
+    /* PROGRESS */
+    .progress-bar-wrap { margin-bottom: 32px; }
+    .progress-label { display: flex; justify-content: space-between; font-size: 13px; color: #888; margin-bottom: 8px; }
+    .progress-bar { height: 6px; background: #E5E7EB; border-radius: 3px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--purple); border-radius: 3px; transition: width 0.4s ease; }
+
+    /* QUESTION CARD */
+    .question-card { display: none; animation: fadeIn 0.3s ease; }
+    .question-card.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+
+    .question-num { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--purple); margin-bottom: 12px; }
+    .question-text { font-family: 'DM Serif Display', serif; font-size: clamp(20px, 3vw, 26px); line-height: 1.3; margin-bottom: 32px; color: var(--text); }
+
+    .options { display: flex; flex-direction: column; gap: 12px; }
+    .option {
+      background: white; border: 2px solid #E5E7EB; border-radius: 16px;
+      padding: 16px 20px; cursor: pointer; font-size: 16px; font-weight: 400;
+      text-align: left; transition: all 0.15s; color: var(--text);
+      display: flex; align-items: center; gap: 12px;
+    }
+    .option:hover { border-color: var(--purple); background: var(--purple-light); }
+    .option.selected { border-color: var(--purple); background: var(--purple-light); color: var(--purple); font-weight: 500; }
+    .option-dot {
+      width: 20px; height: 20px; border-radius: 50%; border: 2px solid #D1D5DB;
+      flex-shrink: 0; transition: all 0.15s;
+    }
+    .option.selected .option-dot { background: var(--purple); border-color: var(--purple); }
+
+    .nav-btns { display: flex; gap: 12px; margin-top: 32px; }
+    .btn-back { background: white; border: 2px solid #E5E7EB; color: #444; padding: 14px 28px; border-radius: 50px; font-size: 15px; font-weight: 500; cursor: pointer; transition: all 0.15s; }
+    .btn-back:hover { border-color: #999; }
+    .btn-next { background: var(--purple); color: white; padding: 14px 36px; border-radius: 50px; font-size: 15px; font-weight: 600; cursor: pointer; border: none; transition: all 0.15s; opacity: 0.4; pointer-events: none; }
+    .btn-next.enabled { opacity: 1; pointer-events: all; }
+    .btn-next.enabled:hover { background: var(--purple-dark); }
+
+    /* RESULT */
+    .result-card { display: none; text-align: center; animation: fadeIn 0.4s ease; }
+    .result-card.active { display: block; }
+    .result-emoji { font-size: 72px; margin-bottom: 16px; }
+    .result-score { font-size: 14px; color: #888; margin-bottom: 8px; }
+    .result-type { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 4vw, 40px); margin-bottom: 16px; color: var(--text); }
+    .result-badge { display: inline-block; padding: 6px 20px; border-radius: 50px; font-size: 13px; font-weight: 600; margin-bottom: 24px; }
+    .badge-low { background: #DCFCE7; color: #16A34A; }
+    .badge-med { background: #FEF9C3; color: #CA8A04; }
+    .badge-high { background: #FEE2E2; color: #DC2626; }
+    .result-desc { font-size: 17px; line-height: 1.8; color: var(--text-2); max-width: 520px; margin: 0 auto 32px; text-align: left; }
+    .result-tips { background: var(--bg); border-radius: 20px; padding: 28px 32px; text-align: left; margin-bottom: 32px; }
+    .result-tips h3 { font-family: 'DM Serif Display', serif; font-size: 20px; margin-bottom: 16px; }
+    .result-tips ul { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .result-tips ul li { font-size: 15px; line-height: 1.6; color: var(--text-2); }
+    .result-cta { background: linear-gradient(135deg, var(--purple) 0%, var(--purple-dark) 100%); border-radius: 24px; padding: 40px 32px; margin-top: 8px; }
+    .result-cta h3 { font-family: 'DM Serif Display', serif; font-size: 26px; color: white; margin-bottom: 10px; }
+    .result-cta p { font-size: 16px; color: rgba(255,255,255,0.8); margin-bottom: 24px; }
+    .btn-download { display: inline-flex; align-items: center; gap: 10px; background: white; color: var(--purple); padding: 16px 32px; border-radius: 50px; font-weight: 600; font-size: 16px; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+    .btn-retake { background: none; border: none; color: rgba(255,255,255,0.7); font-size: 14px; cursor: pointer; margin-top: 16px; display: block; text-align: center; text-decoration: underline; }
+
+    footer { background: #1A1A1A; color: rgba(255,255,255,0.5); padding: 32px 40px; text-align: center; font-size: 14px; }
+    footer a { color: #EDE9FF; text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .quiz-hero { padding: 90px 20px 36px; }
+      .quiz-wrap { padding: 36px 20px 60px; }
+      .result-tips { padding: 20px; }
+      .result-cta { padding: 28px 20px; }
+    }
+  
+    /* Lang switcher */
+    .lang-switcher {
+      display: flex; align-items: center; gap: 4px;
+      margin-left: 8px;
+    }
+    .lang-switcher a {
+      font-size: 12px; font-weight: 600; letter-spacing: 0.5px;
+      padding: 4px 8px; border-radius: 6px;
+      text-decoration: none; color: #888;
+      transition: all 0.15s;
+      border: 1px solid transparent;
+    }
+    .lang-switcher a.active-lang {
+      color: #7B3FE4; background: #EDE9FF;
+      border-color: rgba(123,63,228,0.2);
+    }
+    .lang-switcher a:hover:not(.active-lang) { color: #444; background: #F5F5F5; }
+    .lang-sep { color: #ddd; font-size: 12px; }
+
+  
+    .result-tips h4{font-size:15px;font-weight:600;color:#1A1A1A;margin:16px 0 6px}
+    .result-tips a,.seo-content a{color:#7B3FE4}
+    .dim-bars{text-align:left;background:#fff;border:1px solid #EDE9FF;border-radius:16px;padding:24px;margin:24px 0}
+    .dim-bars h3{font-size:16px;font-weight:600;margin-bottom:16px}
+    .dim-row{margin-bottom:14px}
+    .dim-label{display:flex;justify-content:space-between;font-size:14px;color:#444;margin-bottom:6px}
+    .dim-bar{height:10px;background:#EDE9FF;border-radius:6px;overflow:hidden}
+    .dim-fill{height:100%;background:linear-gradient(90deg,#9b6bf0,#7B3FE4);border-radius:6px}
+    .result-note{font-size:12px;color:#888;margin-top:20px}
+    .result-cta .btn-retake{display:block;margin:16px auto 0}
+    .option{width:100%}
+    .seo-content{max-width:720px;margin:0 auto;padding:40px 24px 80px}
+    .seo-content h2{font-family:'DM Serif Display',serif;font-size:26px;margin:40px 0 14px;color:#1A1A1A}
+    .seo-content p{font-size:16px;line-height:1.8;color:#333;margin-bottom:16px}
+    .seo-content ul{padding-left:22px;margin-bottom:16px}
+    .seo-content li{font-size:16px;line-height:1.7;color:#333;margin-bottom:6px}
+    .faq-section{background:#F9F7FF;border-radius:20px;padding:32px;margin:40px 0}
+    .faq-section h2{margin-top:0}
+    .faq-item{border-bottom:1px solid rgba(123,63,228,0.15);padding:16px 0}
+    .faq-item:last-child{border-bottom:none}
+    .faq-item h3{font-size:16px;font-weight:600;margin-bottom:8px}
+    .faq-item p{font-size:15px;color:#555;margin:0}
+    .related-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media(max-width:600px){.related-cards{grid-template-columns:1fr}.faq-section{padding:24px}}
+    .related-card{display:block;padding:16px;background:#F5F5F5;border-radius:12px;text-decoration:none;color:#1A1A1A !important;font-size:14px;font-weight:500}
+    .related-card:hover{background:#EDE9FF}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/" class="nav-logo"><img src="/images/logo.png" style="width:32px;height:32px;border-radius:8px;flex-shrink:0;" alt="SoulCue">SoulCue</a>
+  <div class="nav-links" id="navLinks">
+    <a href="/es/">Inicio</a><a href="/es/guias">Guías</a>
+    <a href="/es/tests">Tests</a><a href="/es/acerca">Acerca</a>
+    <div class="lang-switcher">
+      <a href="/overthinking-test">EN</a><span class="lang-sep">|</span>
+      <a href="/es/test-de-personalidad" class="active-lang">ES</a>
+    </div>
+  </div>
+  <a href="https://apps.apple.com/us/app/soulcue-ai-growth-coach/id6754840010" class="nav-cta" target="_blank" rel="noopener">Descargar Gratis</a>
+  <button class="nav-burger" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</nav>
+<div class="quiz-hero">
+  <div class="quiz-tag">Test gratis · 4 minutos</div>
+  <h1>Test de personalidad: descubre tus 5 grandes rasgos</h1>
+  <p>Un test breve basado en el modelo Big Five, el más respaldado por la ciencia. Sin tipos ni etiquetas: descubre dónde te ubicas en los cinco grandes rasgos de personalidad.</p>
+  <div class="quiz-meta"><span>⏱ 4 min</span><span>📋 20 preguntas</span><span>✨ Resultado al instante</span></div>
+</div>
+<div class="quiz-wrap">
+  <div class="progress-bar-wrap" id="progressWrap">
+    <div class="progress-label"><span id="progressText"></span><span id="progressPct"></span></div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+  </div>
+  <div id="quizQuestions"><noscript><p>Activa JavaScript en tu navegador para hacer el test.</p></noscript></div>
+  <div id="resultSection" style="display:none"></div>
+</div>
+<div class="seo-content">
+
+<h2>¿Qué mide este test de personalidad?</h2>
+<p>Este test se basa en el modelo de los <strong>cinco grandes rasgos de personalidad</strong>, conocido en inglés como <em>Big Five</em> u OCEAN. Es el modelo de personalidad con más respaldo científico: se ha estudiado durante décadas en decenas de países y culturas.</p>
+<p>En lugar de encasillarte en un "tipo", te muestra dónde te ubicas en cinco rasgos que van de un extremo a otro. La mayoría de las personas está en algún punto intermedio.</p>
+
+<h2>Los 5 grandes rasgos de personalidad</h2>
+<div class="tw"><table><thead><tr><th>Rasgo</th><th>Puntuación alta</th><th>Puntuación baja</th></tr></thead><tbody><tr><td><strong>Extraversión</strong></td><td>Sociable, enérgico, hablador</td><td>Reservado, tranquilo, reflexivo</td></tr><tr><td><strong>Amabilidad</strong></td><td>Empático, cooperativo, confiado</td><td>Directo, competitivo, escéptico</td></tr><tr><td><strong>Responsabilidad</strong></td><td>Organizado, constante, cumplidor</td><td>Flexible, espontáneo, despreocupado</td></tr><tr><td><strong>Estabilidad emocional</strong></td><td>Sereno, se recupera rápido</td><td>Sensible, siente con intensidad</td></tr><tr><td><strong>Apertura a la experiencia</strong></td><td>Curioso, imaginativo, creativo</td><td>Práctico, concreto, tradicional</td></tr></tbody></table></div>
+<p>En la literatura científica, la estabilidad emocional se describe muchas veces por su polo opuesto, el <em>neuroticismo</em>. Aquí usamos el nombre en positivo porque es más claro.</p>
+<div class="highlight-box"><p><strong>Ningún extremo es mejor.</strong> Una persona con baja extraversión no es "menos" que una muy sociable: cada polo tiene fortalezas y retos. Lo útil es conocer tu combinación para entender cómo reaccionas y qué necesitas.</p></div>
+
+<h2>¿En qué se basa este test?</h2>
+<p>Las 20 preguntas son una adaptación al español del <strong>Mini-IPIP</strong> (Donnellan y su equipo, 2006), una versión breve de 4 preguntas por rasgo creada a partir del <em>International Personality Item Pool</em>, un banco de preguntas de dominio público para la investigación en personalidad. Una versión corta como esta da una buena primera idea, pero es menos precisa que los cuestionarios largos que usan los profesionales.</p>
+
+<h2>Test Big Five o test MBTI: ¿cuál es mejor?</h2>
+<p>El test MBTI (Myers-Briggs), con sus 16 tipos como INFJ o ENTP, es muy popular. La diferencia principal es que el MBTI te asigna un <strong>tipo</strong> cerrado, mientras que el Big Five mide <strong>rasgos en una escala continua</strong>. Esto importa porque la mayoría de las personas puntúa cerca del medio, y un pequeño cambio en las respuestas puede cambiar tu tipo MBTI de una semana a otra. Por eso la investigación en psicología usa mayoritariamente el modelo de los cinco grandes rasgos.</p>
+
+<h2>¿La personalidad puede cambiar?</h2>
+<p>Sí, aunque despacio. Un metaanálisis de 92 estudios (Roberts, Walton y Viechtbauer, 2006) mostró que, en promedio, las personas se vuelven más responsables, amables y emocionalmente estables con los años. Y una revisión de 207 estudios (Roberts y su equipo, 2017) encontró que la terapia y otras intervenciones también producen cambios en algunos rasgos, sobre todo en la estabilidad emocional.</p>
+<p>Conocer tus rasgos no es ponerte una etiqueta: es un punto de partida. Si quieres seguir explorándote, prueba el <a href="/es/test-de-autoconocimiento">test de autoconocimiento</a> o lee nuestra guía de <a href="/es/autoconocimiento">autoconocimiento</a>.</p>
+
+<h2>Lo que este test no es</h2>
+<p>Es una herramienta de reflexión personal, no una evaluación psicológica ni un diagnóstico, y no sirve para detectar trastornos de la personalidad. Tus respuestas no se guardan ni se envían a ningún sitio.</p>
+
+<div class="faq-section"><h2>Preguntas frecuentes</h2><div class="faq-item"><h3>¿Qué es el test de los 5 grandes rasgos de personalidad?</h3><p>Es un test basado en el modelo Big Five, que describe la personalidad en cinco rasgos: extraversión, amabilidad, responsabilidad, estabilidad emocional y apertura a la experiencia. Es el modelo con más respaldo científico.</p></div><div class="faq-item"><h3>¿Cuánto tarda el test?</h3><p>Unos 4 minutos. Son 20 afirmaciones con cinco opciones de respuesta.</p></div><div class="faq-item"><h3>¿Este test es gratis?</h3><p>Sí. Es gratis, no necesitas registrarte y ves el resultado al instante.</p></div><div class="faq-item"><h3>¿Es mejor que el test MBTI?</h3><p>Miden cosas distintas. El MBTI te asigna uno de 16 tipos; el Big Five mide rasgos en una escala continua. La investigación en psicología usa sobre todo el Big Five porque sus resultados son más estables y predicen mejor la conducta.</p></div><div class="faq-item"><h3>¿Mi personalidad puede cambiar?</h3><p>Sí, de forma gradual. La investigación muestra que muchas personas se vuelven más responsables, amables y estables emocionalmente con los años, y que algunos rasgos cambian con intervenciones como la terapia.</p></div></div>
+<div class="sources" id="referencias" style="margin-top:32px"><h2 style="font-size:20px">Fuentes</h2><ol style="padding-left:20px;font-size:14px;color:#555;line-height:1.6"><li>Donnellan, M. B., Oswald, F. L., Baird, B. M., y Lucas, R. E. (2006). The Mini-IPIP scales: Tiny-yet-effective measures of the Big Five factors of personality. <em>Psychological Assessment</em>, 18(2), 192–203.</li><li>Goldberg, L. R., et al. (2006). The International Personality Item Pool and the future of public-domain personality measures. <em>Journal of Research in Personality</em>, 40(1), 84–96.</li><li>McCrae, R. R., y Costa, P. T. (1997). Personality trait structure as a human universal. <em>American Psychologist</em>, 52(5), 509–516.</li><li>Roberts, B. W., Walton, K. E., y Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies. <em>Psychological Bulletin</em>, 132(1), 1–25.</li><li>Roberts, B. W., et al. (2017). A systematic review of personality trait change through intervention. <em>Psychological Bulletin</em>, 143(2), 117–141.</li><li>Pittenger, D. J. (2005). Cautionary comments regarding the Myers-Briggs Type Indicator. <em>Consulting Psychology Journal: Practice and Research</em>, 57(3), 210–221.</li></ol></div>
+<h2>También puede interesarte</h2><div class="related-cards"><a href="/es/test-de-autoconocimiento" class="related-card">→ Test de autoconocimiento</a><a href="/es/test-de-inteligencia-emocional" class="related-card">→ Test de inteligencia emocional</a><a href="/es/autoconocimiento" class="related-card">→ Autoconocimiento</a><a href="/es/tests" class="related-card">→ Todos los tests</a></div>
+</div>
+<footer><p>&copy; 2026 SoulCue &nbsp;·&nbsp; <a href="/es/">Inicio</a> &nbsp;·&nbsp; <a href="/es/guias">Guías</a> &nbsp;·&nbsp; <a href="/es/tests">Tests</a> &nbsp;·&nbsp; <a href="/privacy">Privacidad</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/soulcueai/" target="_blank" rel="noopener">Instagram</a></p>
+<p style="margin-top:8px;font-size:12px;color:rgba(255,255,255,0.4);">Este test es una herramienta de reflexión personal, no un diagnóstico.</p></footer>
+<script>window.QUIZ={"id": "personalidad", "scale": [["Muy en desacuerdo", 1], ["En desacuerdo", 2], ["Ni de acuerdo ni en desacuerdo", 3], ["De acuerdo", 4], ["Muy de acuerdo", 5]], "scaleMin": 1, "scaleMax": 5, "totalMax": 100, "dimsTitle": "Tu perfil en los 5 grandes rasgos", "tipsTitle": "", "ctaTitle": "Conócete un poco más cada día", "ctaText": "SoulCue te ayuda a notar cómo tus rasgos se reflejan en tus emociones y decisiones del día a día.", "dims": {"ext": {"name": "Extraversión", "lo": "Reservado", "hi": "Sociable", "H": "Te recargas estando con gente. Disfrutas conversar, conocer personas y ser parte de la acción. Tu reto puede ser darte espacios de calma para escucharte a ti.", "M": "Te mueves bien en los dos mundos: disfrutas de la gente, pero también necesitas tiempo a solas. Puedes adaptarte según el momento.", "L": "Te recargas en la calma o con pocas personas de confianza. Sueles pensar antes de hablar y prefieres conversaciones profundas a las multitudes. No es timidez: es tu forma de recuperar energía.", "tips": []}, "ama": {"name": "Amabilidad", "lo": "Directo", "hi": "Empático", "H": "Te importa cómo se sienten los demás y buscas la armonía. Eres buena compañía en momentos difíciles. Tu reto puede ser poner límites sin sentir culpa.", "M": "Equilibras la empatía con la defensa de tus propios intereses. Puedes ser cálido y, cuando hace falta, firme.", "L": "Eres directo y te cuesta menos decir lo que piensas aunque incomode. Esto te ayuda a negociar y a tomar decisiones difíciles. Tu reto puede ser cuidar cómo lo dices.", "tips": []}, "res": {"name": "Responsabilidad", "lo": "Flexible", "hi": "Organizado", "H": "Eres organizado, constante y cumples lo que te propones. Planificar te da tranquilidad. Tu reto puede ser no exigirte de más ni volverte rígido.", "M": "Eres responsable con lo importante, pero también sabes soltar el control cuando conviene.", "L": "Eres espontáneo y flexible: te adaptas a lo inesperado y no te agobia el desorden. Si te cuesta terminar cosas, pequeños hábitos y listas cortas pueden ayudarte.", "tips": []}, "est": {"name": "Estabilidad emocional", "lo": "Sensible", "hi": "Sereno", "H": "Sueles mantener la calma ante los problemas y te recuperas rápido de los malos momentos.", "M": "Tienes una estabilidad emocional intermedia: hay situaciones que te afectan y otras que manejas con calma.", "L": "Sientes las emociones con intensidad y te afectan los cambios y las tensiones. Esa sensibilidad también te hace perceptivo. Las <a href=\"/es/tecnicas-de-regulacion-emocional\">técnicas de regulación emocional</a> pueden ayudarte a sentirte más estable.", "tips": []}, "ape": {"name": "Apertura a la experiencia", "lo": "Práctico", "hi": "Curioso", "H": "Eres curioso, imaginativo y te atraen las ideas nuevas, el arte y las experiencias distintas.", "M": "Te interesan las ideas nuevas, pero también valoras lo conocido y lo práctico.", "L": "Eres práctico y con los pies en la tierra. Prefieres lo concreto y lo probado a las teorías abstractas, lo que te hace confiable y realista.", "tips": []}}, "questions": [{"t": "Soy el alma de la fiesta.", "d": "ext"}, {"t": "Me identifico con los sentimientos de los demás.", "d": "ama"}, {"t": "Hago mis tareas en cuanto puedo, sin dejarlas para después.", "d": "res"}, {"t": "Tengo cambios de humor frecuentes.", "d": "est", "rev": true}, {"t": "Tengo una imaginación muy viva.", "d": "ape"}, {"t": "No hablo mucho.", "d": "ext", "rev": true}, {"t": "No me interesan mucho los problemas de los demás.", "d": "ama", "rev": true}, {"t": "Muchas veces olvido poner las cosas en su lugar.", "d": "res", "rev": true}, {"t": "Estoy tranquilo la mayor parte del tiempo.", "d": "est"}, {"t": "No me interesan las ideas abstractas.", "d": "ape", "rev": true}, {"t": "En las reuniones platico con muchas personas distintas.", "d": "ext"}, {"t": "Siento las emociones de los demás.", "d": "ama"}, {"t": "Me gusta el orden.", "d": "res"}, {"t": "Me altero con facilidad.", "d": "est", "rev": true}, {"t": "Me cuesta entender las ideas abstractas.", "d": "ape", "rev": true}, {"t": "Prefiero quedarme en segundo plano.", "d": "ext", "rev": true}, {"t": "En realidad no me interesan mucho los demás.", "d": "ama", "rev": true}, {"t": "Suelo hacer un desorden con las cosas.", "d": "res", "rev": true}, {"t": "Rara vez me siento triste o decaído.", "d": "est"}, {"t": "No tengo mucha imaginación.", "d": "ape", "rev": true}], "bands": [{"max": 100, "emoji": "🧩", "badge": "badge-med", "label": "Perfil Big Five", "title": "Tu perfil de personalidad", "desc": "No hay resultados buenos ni malos: cada rasgo tiene ventajas en ambos extremos. Así se ve tu combinación."}]};</script>
+<script>(function(){
+  var C = window.QUIZ;
+  var N = C.questions.length;
+  var answers = new Array(N).fill(null);
+  var cur = 0;
+  var wrap = document.getElementById('quizQuestions');
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  // Render questions
+  var html = '';
+  C.questions.forEach(function(q, i){
+    var opts = q.opts || C.scale;
+    html += '<div class="question-card' + (i === 0 ? ' active' : '') + '" data-q="' + i + '">' +
+      '<div class="question-num">Pregunta ' + (i + 1) + ' de ' + N + '</div>' +
+      '<div class="question-text">' + esc(q.t) + '</div><div class="options">';
+    opts.forEach(function(o){
+      html += '<button type="button" class="option" data-score="' + o[1] + '"><span class="option-dot"></span>' + esc(o[0]) + '</button>';
+    });
+    html += '</div><div class="nav-btns">' +
+      (i > 0 ? '<button type="button" class="btn-back">← Atrás</button>' : '') +
+      '<button type="button" class="btn-next' + (i === N - 1 ? ' btn-submit' : '') + '">' + (i === N - 1 ? 'Ver mi resultado →' : 'Siguiente →') + '</button>' +
+      '</div></div>';
+  });
+  wrap.innerHTML = html;
+  var cards = wrap.querySelectorAll('.question-card');
+
+  function progress(){
+    var pct = Math.round(cur / N * 100);
+    document.getElementById('progressFill').style.width = pct + '%';
+    document.getElementById('progressText').textContent = 'Pregunta ' + (cur + 1) + ' de ' + N;
+    document.getElementById('progressPct').textContent = pct + '%';
+  }
+  function show(i){
+    cards[cur].classList.remove('active');
+    cur = i;
+    cards[cur].classList.add('active');
+    progress();
+  }
+
+  wrap.addEventListener('click', function(e){
+    var opt = e.target.closest('.option');
+    if (opt) {
+      var card = opt.closest('.question-card');
+      card.querySelectorAll('.option').forEach(function(o){ o.classList.remove('selected'); });
+      opt.classList.add('selected');
+      answers[cur] = Number(opt.getAttribute('data-score'));
+      card.querySelector('.btn-next').classList.add('enabled');
+      return;
+    }
+    if (e.target.closest('.btn-back')) { show(cur - 1); return; }
+    if (e.target.closest('.btn-next')) {
+      if (answers[cur] === null) return;
+      if (cur < N - 1) show(cur + 1); else result();
+    }
+  });
+
+  function score(i){
+    var q = C.questions[i], v = answers[i];
+    if (q.opts) return v;
+    return q.rev ? (C.scaleMax + C.scaleMin - v) : v;
+  }
+
+  function result(){
+    var dims = Object.keys(C.dims).map(function(k){
+      var idx = [], s = 0;
+      C.questions.forEach(function(q, i){ if (q.d === k) { idx.push(i); s += score(i); } });
+      var min = idx.length * C.scaleMin, max = idx.length * C.scaleMax;
+      var pct = Math.round((s - min) / (max - min) * 100);
+      return { k: k, pct: pct, lvl: pct >= 67 ? 'H' : (pct <= 33 ? 'L' : 'M') };
+    });
+    var top = dims.slice().sort(function(a,b){ return Math.abs(b.pct-50) - Math.abs(a.pct-50); })[0];
+    var topD = C.dims[top.k];
+    var topWord = top.pct >= 50 ? topD.hi : topD.lo;
+    var band = C.bands[0];
+    var out = '<div class="result-card active">' +
+      '<div class="result-emoji">' + band.emoji + '</div>' +
+      '<div class="result-type">' + esc(band.title) + '</div>' +
+      '<div class="result-badge ' + band.badge + '">Tu rasgo más marcado: ' + esc(topD.name) + ' (' + esc(topWord) + ')</div>' +
+      '<div class="result-desc">' + band.desc + '</div>' +
+      '<div class="dim-bars"><h3>' + esc(C.dimsTitle) + '</h3>';
+    dims.forEach(function(d){
+      var D = C.dims[d.k];
+      out += '<div class="dim-row"><div class="dim-label"><span>' + esc(D.name) + '</span><span>' + d.pct + '%</span></div>' +
+        '<div class="dim-bar"><div class="dim-fill" style="width:' + d.pct + '%"></div></div>' +
+        '<div class="dim-label" style="font-size:12px;color:#999;margin-top:4px"><span>' + esc(D.lo) + '</span><span>' + esc(D.hi) + '</span></div></div>';
+    });
+    out += '</div><div class="result-tips"><h3>Qué significa tu resultado</h3>';
+    dims.forEach(function(d){ var D = C.dims[d.k]; out += '<h4>' + esc(D.name) + ' · ' + d.pct + '%</h4><p>' + D[d.lvl] + '</p>'; });
+    out += '</div>';
+    out += '<div class="result-cta"><h3>' + esc(C.ctaTitle) + '</h3><p>' + esc(C.ctaText) + '</p>' +
+      '<a href="https://apps.apple.com/us/app/soulcue-ai-growth-coach/id6754840010?utm_source=quiz&utm_medium=' + C.id + '-' + top.k + '&utm_campaign=download" class="btn-download" target="_blank" rel="noopener">Descargar SoulCue gratis</a>' +
+      '<button type="button" class="btn-retake">Repetir el test</button></div>' +
+      '<p class="result-note">Este test se basa en el modelo de los cinco grandes rasgos y en ítems de dominio público del International Personality Item Pool. Es una herramienta de reflexión personal, no una evaluación psicológica ni un diagnóstico.</p></div>';
+    wrap.style.display = 'none';
+    document.getElementById('progressWrap').style.display = 'none';
+    var rs = document.getElementById('resultSection');
+    rs.innerHTML = out;
+    rs.style.display = 'block';
+    rs.querySelector('.btn-retake').addEventListener('click', retake);
+    window.scrollTo({ top: document.querySelector('.quiz-wrap').offsetTop - 80, behavior: 'smooth' });
+    if (typeof gtag !== 'undefined') gtag('event', 'quiz_completed', { event_label: C.id + ':' + top.k });
+  }
+
+  function retake(){
+    answers.fill(null);
+    cards.forEach(function(c){
+      c.classList.remove('active');
+      c.querySelectorAll('.option').forEach(function(o){ o.classList.remove('selected'); });
+      c.querySelector('.btn-next').classList.remove('enabled');
+    });
+    cur = 0; cards[0].classList.add('active'); progress();
+    document.getElementById('resultSection').style.display = 'none';
+    document.getElementById('progressWrap').style.display = 'block';
+    wrap.style.display = 'block';
+    window.scrollTo({ top: document.querySelector('.quiz-wrap').offsetTop - 80, behavior: 'smooth' });
+  }
+
+  progress();
+})();
+</script>
+</body></html>
