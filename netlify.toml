@@ -689,3 +689,15 @@
   to = "/es/autoestima-baja"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/es/test-de-personalidad.html"
+  to = "/es/test-de-personalidad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/escala-de-autoestima-de-rosenberg.html"
+  to = "/es/escala-de-autoestima-de-rosenberg"
+  status = 301
+  force = true
