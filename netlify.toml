@@ -211,7 +211,7 @@
 
 [[redirects]]
   from = "/emotional-triggers-meaning-what-they-are-and-how-to-take-back-control.html"
-  to = "/emotional-triggers-meaning-what-they-are-and-how-to-take-back-control"
+  to = "/emotional-triggers"
   status = 301
   force = true
 
@@ -475,7 +475,7 @@
 
 [[redirects]]
   from = "/understanding-emotional-triggers-how-to-recognize-and-respond-to-them.html"
-  to = "/understanding-emotional-triggers-how-to-recognize-and-respond-to-them"
+  to = "/emotional-triggers"
   status = 301
   force = true
 
@@ -699,5 +699,17 @@
 [[redirects]]
   from = "/es/escala-de-autoestima-de-rosenberg.html"
   to = "/es/escala-de-autoestima-de-rosenberg"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/emotional-triggers-meaning-what-they-are-and-how-to-take-back-control"
+  to = "/emotional-triggers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/understanding-emotional-triggers-how-to-recognize-and-respond-to-them"
+  to = "/emotional-triggers"
   status = 301
   force = true
