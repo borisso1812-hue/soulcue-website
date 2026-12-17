@@ -295,7 +295,7 @@
 
 [[redirects]]
   from = "/es/ideas-autocuidado-salud-mental.html"
-  to = "/es/ideas-autocuidado-salud-mental"
+  to = "/es/que-es-el-autocuidado"
   status = 301
   force = true
 
@@ -313,13 +313,13 @@
 
 [[redirects]]
   from = "/es/por-que-me-siento-ansioso-sin-razon.html"
-  to = "/es/por-que-me-siento-ansioso-sin-razon"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
 
 [[redirects]]
   from = "/es/preguntas-para-diario-ansiedad.html"
-  to = "/es/preguntas-para-diario-ansiedad"
+  to = "/es/diario-emocional"
   status = 301
   force = true
 
@@ -349,7 +349,7 @@
 
 [[redirects]]
   from = "/es/tecnicas-de-grounding-para-ansiedad.html"
-  to = "/es/tecnicas-de-grounding-para-ansiedad"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
 
@@ -572,25 +572,25 @@
 
 [[redirects]]
   from = "/es/Preguntas para diario sobre ansiedad"
-  to = "/es/preguntas-para-diario-ansiedad"
+  to = "/es/diario-emocional"
   status = 301
   force = true
 
 [[redirects]]
   from = "/es/Preguntas%20para%20diario%20sobre%20ansiedad"
-  to = "/es/preguntas-para-diario-ansiedad"
+  to = "/es/diario-emocional"
   status = 301
   force = true
 
 [[redirects]]
   from = "/es/Preguntas para diario"
-  to = "/es/preguntas-para-diario-ansiedad"
+  to = "/es/diario-emocional"
   status = 301
   force = true
 
 [[redirects]]
   from = "/es/Preguntas%20para%20diario"
-  to = "/es/preguntas-para-diario-ansiedad"
+  to = "/es/diario-emocional"
   status = 301
   force = true
 
@@ -620,13 +620,13 @@
 
 [[redirects]]
   from = "/es/T%C3%A9cnicas%20de%20grounding"
-  to = "/es/tecnicas-de-grounding-para-ansiedad"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
 
 [[redirects]]
   from = "/es/Técnicas de grounding"
-  to = "/es/tecnicas-de-grounding-para-ansiedad"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
 
@@ -644,13 +644,13 @@
 
 [[redirects]]
   from = "/es/¿Por qué me siento ansioso sin razón"
-  to = "/es/por-que-me-siento-ansioso-sin-razon"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
 
 [[redirects]]
   from = "/es/%C2%BFPor%20qu%C3%A9%20me%20siento%20ansioso%20sin%20raz%C3%B3n"
-  to = "/es/por-que-me-siento-ansioso-sin-razon"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
 
@@ -711,5 +711,29 @@
 [[redirects]]
   from = "/understanding-emotional-triggers-how-to-recognize-and-respond-to-them"
   to = "/emotional-triggers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/ideas-autocuidado-salud-mental"
+  to = "/es/que-es-el-autocuidado"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/preguntas-para-diario-ansiedad"
+  to = "/es/diario-emocional"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/tecnicas-de-grounding-para-ansiedad"
+  to = "/es/como-calmar-la-ansiedad"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/es/por-que-me-siento-ansioso-sin-razon"
+  to = "/es/como-calmar-la-ansiedad"
   status = 301
   force = true
